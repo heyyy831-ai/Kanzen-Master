@@ -384,6 +384,9 @@
   .nav .home{flex:none;border:0;background:transparent;color:var(--ink-2);font-size:13px;font-weight:700;padding:6px 12px;border-radius:99px}
   .nav .home[aria-current="page"]{background:var(--navy);color:var(--paper)}
   .nav .home:hover:not([aria-current="page"]){background:var(--soft);color:var(--ink)}
+  .nav a.home{text-decoration:none;white-space:nowrap}
+  .nav .home.info{border:1px solid var(--rule);background:var(--paper);color:var(--navy)}
+  .nav .home.info:hover{background:var(--soft);color:var(--ink)}
   .nav .cur-cat{font-size:13px;font-weight:700;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
   .view{display:none}.view.on{display:block}
   .home-lead{margin:22px 0 6px;color:var(--ink-2);font-size:14.5px}
@@ -450,6 +453,7 @@ if (EMBED) document.documentElement.classList.add("embed");
 <nav class="nav" aria-label="メニュー">
   <div class="nav-in">
     <button class="home" id="homeBtn" type="button" aria-current="page">カテゴリー一覧</button>
+    <a class="home info" id="infoBtn" href="ibunka-infographic.pdf" target="_blank" rel="noopener">インフォグラフィック版</a>
     <span class="cur-cat" id="curCat"></span>
     <button class="theme" id="themeBtn" type="button" aria-pressed="false">ダーク</button>
   </div>
